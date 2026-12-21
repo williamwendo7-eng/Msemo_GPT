@@ -1,16 +1,4 @@
-"""
-STEP 1 - THE DATA
-=================
-A neural network learns from examples. Here each example is a picture of a
-handwritten digit (0-9) plus its correct label.
 
-Two datasets are supported:
-  "digits" -> tiny 8x8 pictures (1,797 of them). Loads instantly. START HERE.
-  "mnist"  -> classic 28x28 pictures (70,000 of them). Needs internet to
-              download once, and trains slower. Do this second.
-
-We only use scikit-learn to DOWNLOAD the data. The model itself is pure NumPy.
-"""
 import numpy as np
 
 
